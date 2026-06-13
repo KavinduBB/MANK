@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MANK">
+  <defs>
+    <linearGradient id="mankBlue" x1="8" y1="8" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E5FE0"/>
+      <stop offset="0.55" stop-color="#2D7FF0"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <!-- stacked books -->
+  <g fill="url(#mankBlue)">
+    <rect x="14" y="40" width="36" height="6.5" rx="2.2" opacity="0.95"/>
+    <rect x="17" y="49" width="30" height="6.5" rx="2.2" opacity="0.80"/>
+    <rect x="13" y="58" width="38" height="6.5" rx="2.2" opacity="0.65"/>
+  </g>
+  <!-- page hints -->
+  <g fill="#ffffff" opacity="0.55">
+    <rect x="16.5" y="42.3" width="3" height="2" rx="1"/>
+    <rect x="19.5" y="51.3" width="3" height="2" rx="1"/>
+    <rect x="15.5" y="60.3" width="3" height="2" rx="1"/>
+  </g>
+  <!-- mortarboard cap -->
+  <path d="M21 22 L43 22 L41 31 Q32 36 23 31 Z" fill="url(#mankBlue)"/>
+  <!-- board -->
+  <path d="M32 8 L58 18 L32 28 L6 18 Z" fill="url(#mankBlue)"/>
+  <path d="M32 12.4 L48.5 18 L32 23.6 L15.5 18 Z" fill="#ffffff" opacity="0.18"/>
+  <!-- tassel -->
+  <path d="M32 18 L50 19.5 L50 30" stroke="url(#mankBlue)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="50" cy="32.5" r="3" fill="url(#mankBlue)"/>
+  <circle cx="32" cy="18" r="2.4" fill="url(#mankBlue)"/>
+</svg>

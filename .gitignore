@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build / temp / preview artifacts
+_preview_*.png
+_check_*.png
+_logo_check.png
+*.log
+
+# Node (if tooling is added later)
+node_modules/
+dist/
+.cache/

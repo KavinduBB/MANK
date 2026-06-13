@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MANK Service International — Academic Solutions & Technology for Universities</title>
+  <meta name="description" content="MANK Service International empowers universities and institutes across Sri Lanka with academic integrity tools, research solutions, library supply, and custom software, web & automation development." />
+  <link rel="icon" type="image/png" href="assets/logo-mark.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo-mark.png" alt="MANK logo" class="brand__mark" />
+        <span class="brand__name">MANK<span>SERVICE INTERNATIONAL</span></span>
+      </a>
+      <div class="nav__links">
+        <a href="#solutions">Academic</a>
+        <a href="#services">Technology</a>
+        <a href="#process">How We Work</a>
+        <a href="#why">Why MANK</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav__cta">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          Get a Quote
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="nav__burger" id="burger" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- mobile drawer -->
+  <div class="drawer" id="drawer">
+    <div class="drawer__panel">
+      <a href="#solutions">Academic Solutions</a>
+      <a href="#services">Technology Services</a>
+      <a href="#process">How We Work</a>
+      <a href="#why">Why MANK</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-primary">Get a Quote</a>
+    </div>
+  </div>
+
+  <span id="top"></span>
+
+  <!-- ===================== HERO ===================== -->
+  <header class="hero">
+    <div class="hero__bg">
+      <div class="grid-bg"></div>
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+    </div>
+
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow" data-reveal><span class="dot"></span>Serving universities &amp; institutes across Sri Lanka</span>
+        <h1 data-reveal data-reveal-delay="1">
+          Academic integrity &amp;<br />
+          <span class="grad-text">technology, delivered together.</span>
+        </h1>
+        <p class="hero__sub" data-reveal data-reveal-delay="2">
+          MANK Service International equips higher-education and research institutions with trusted
+          plagiarism &amp; AI-detection tools, academic resources and library supply — and builds the
+          websites, software and automations that move them forward.
+        </p>
+        <div class="hero__actions" data-reveal data-reveal-delay="3">
+          <a href="#solutions" class="btn btn-primary">
+            Explore solutions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Talk to our team</a>
+        </div>
+        <div class="hero__chips" data-reveal data-reveal-delay="4">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Authorized Drillbit partner</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>University library supply</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Software &amp; automation</span>
+        </div>
+      </div>
+
+      <!-- Live dashboard mockup -->
+      <div class="hero__mock-col" data-reveal data-reveal-delay="2">
+        <div class="mock">
+          <div class="mock__bar">
+            <div class="mock__dots"><i></i><i></i><i></i></div>
+            <span class="mock__title">originality-report · MANK</span>
+            <span class="mock__live"><i></i>LIVE</span>
+          </div>
+          <div class="mock__body">
+            <div class="scan-doc">
+              <div class="scan-line"></div>
+              <div class="scan-doc__lines">
+                <span></span><span></span><span class="hot"></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="gauge-row">
+              <div class="gauge">
+                <div class="gauge__label"><span>Originality</span><span>✓</span></div>
+                <div class="gauge__val gauge__val--ok" data-count="91" data-suffix="%">0%</div>
+                <div class="gauge__track"><div class="gauge__fill gauge__fill--ok" data-fill="91"></div></div>
+              </div>
+              <div class="gauge">
+                <div class="gauge__label"><span>AI Content</span><span>⚡</span></div>
+                <div class="gauge__val gauge__val--brand" data-count="6" data-suffix="%">0%</div>
+                <div class="gauge__track"><div class="gauge__fill gauge__fill--brand" data-fill="6"></div></div>
+              </div>
+            </div>
+            <div class="mock__tags">
+              <span class="tag tag--ok"><i></i>Citations matched</span>
+              <span class="tag tag--brand"><i></i>142 sources checked</span>
+              <span class="tag tag--ai"><i></i>AI-writing scan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mock-float mf--1">
+          <div class="mock-float__icn" style="background:linear-gradient(135deg,#10B981,#34D399)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <div><small>Report ready</small><b>Verified</b></div>
+        </div>
+        <div class="mock-float mf--2">
+          <div class="mock-float__icn" style="background:var(--grad-brand)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <div><small>Processing</small><b>1,284 docs</b></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== TRUST + STATS ===================== -->
+  <section class="section--tight trust">
+    <div class="wrap">
+      <p class="trust__label" data-reveal>Trusted by academic &amp; research institutions</p>
+      <div class="marquee" data-reveal>
+        <div class="marquee__track" id="marquee">
+          <!-- duplicated in JS for seamless loop -->
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>State Universities</span>
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>Research Institutes</span>
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>University Libraries</span>
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Higher Education Colleges</span>
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>Professional Bodies</span>
+          <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>EdTech Partners</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat" data-reveal><div class="stat__num grad-text" data-count="40" data-suffix="+">0</div><div class="stat__label">Institutions served</div></div>
+        <div class="stat" data-reveal data-reveal-delay="1"><div class="stat__num grad-text" data-count="250" data-suffix="K+">0</div><div class="stat__label">Documents screened</div></div>
+        <div class="stat" data-reveal data-reveal-delay="2"><div class="stat__num grad-text" data-count="15" data-suffix="+">0</div><div class="stat__label">Years in academia</div></div>
+        <div class="stat" data-reveal data-reveal-delay="3"><div class="stat__num grad-text" data-count="120" data-suffix="+">0</div><div class="stat__label">Projects delivered</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PILLARS ===================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head sec-head--center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>One partner, two strengths</span>
+        <h2 class="h-sec">Everything an institution needs,<br /><span class="grad-text">under one roof.</span></h2>
+        <p class="h-lead">From safeguarding academic integrity to engineering the software that runs your campus — MANK brings academic expertise and technology delivery together.</p>
+      </div>
+
+      <div class="pillars" style="margin-top:54px">
+        <div class="pillar pillar--academic" data-reveal>
+          <div class="pillar__icn" style="background:var(--grad-brand)">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <h3>Academic Solutions</h3>
+          <p>Tools and resources that protect research quality and equip your faculty, students and libraries.</p>
+          <ul class="pillar__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Drillbit plagiarism &amp; AI-content detection</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Academic &amp; research software tools</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>University library book supply</li>
+          </ul>
+          <a href="#solutions" class="pillar__link">See academic solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+
+        <div class="pillar pillar--tech" data-reveal data-reveal-delay="1">
+          <div class="pillar__icn">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Technology Services</h3>
+          <p>Custom digital products built for institutions and businesses — from first pixel to full automation.</p>
+          <ul class="pillar__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Website design &amp; development</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>End-to-end software systems</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Workflow &amp; process automation</li>
+          </ul>
+          <a href="#services" class="pillar__link">See technology services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACADEMIC SOLUTIONS ===================== -->
+  <section class="section" id="solutions" style="background:var(--bg-soft)">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Academic Solutions</span>
+        <h2 class="h-sec">Safeguard integrity. <span class="grad-text">Empower research.</span></h2>
+        <p class="h-lead">The trusted tools and resources Sri Lankan institutions rely on to uphold standards and support scholarship.</p>
+      </div>
+
+      <div class="bento" style="margin-top:50px">
+        <!-- Drillbit feature card -->
+        <div class="card card--feature" data-reveal>
+          <span class="card__badge">Flagship · Authorized Partner</span>
+          <div>
+            <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+            <h3>Drillbit Plagiarism &amp; AI Detection</h3>
+            <p>As an authorized Drillbit partner, MANK provides institutions with cloud-based plagiarism checking and AI-generated-content detection — the engine trusted by 1,150+ universities and the backbone of India's national ShodhShuddhi initiative. Get institution-wide licensing, onboarding and local support.</p>
+            <ul class="pillar__list" style="margin-top:18px">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Originality reports against billions of sources</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>AI &amp; paraphrase detection</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>LMS / Moodle integration &amp; local onboarding</li>
+            </ul>
+          </div>
+          <div class="report">
+            <div class="report__head"><b>Originality Report</b><span>DRILLBIT ENGINE</span></div>
+            <div class="report__body">
+              <div class="donut">
+                <div class="donut__chart" style="--p:.91turn"><div class="donut__hole"><b>91%</b><small>ORIGINAL</small></div></div>
+                <div class="donut__meta">
+                  <div><i style="background:var(--emerald)"></i>Original content</div>
+                  <div><i style="background:#FCA5A5"></i>Matched text · 9%</div>
+                  <div><i style="background:var(--cyan-deep)"></i>AI-flagged · 6%</div>
+                </div>
+              </div>
+              <div class="report__rows">
+                <div class="rrow"><span>Internet sources</span><b>142</b></div>
+                <div class="rrow"><span>Publications</span><b>318</b></div>
+                <div class="rrow"><span>Student papers</span><b>27</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3" data-reveal>
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3>Academic &amp; Research Tools</h3>
+          <p>Reference management, grammar &amp; writing assistants, research analytics and assessment platforms — curated and licensed for your institution's needs.</p>
+        </div>
+
+        <div class="card col-3" data-reveal data-reveal-delay="1">
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <h3>University Library Supply</h3>
+          <p>Our established line — sourcing and supplying academic books and journals to university libraries across Sri Lanka, with title selection and procurement handled end to end.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TECHNOLOGY SERVICES ===================== -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Technology Services</span>
+        <h2 class="h-sec">We build the <span class="grad-text">software behind the work.</span></h2>
+        <p class="h-lead">Modern, reliable digital products for institutions and businesses — designed, engineered and automated by our team.</p>
+      </div>
+
+      <div class="bento" style="margin-top:50px">
+        <div class="card col-2" data-reveal>
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <h3>Website Development</h3>
+          <p>Fast, modern, responsive websites &amp; portals — from institutional sites to product landing pages, designed to convert and built to last.</p>
+        </div>
+        <div class="card col-2" data-reveal data-reveal-delay="1">
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg></div>
+          <h3>Software Systems</h3>
+          <p>End-to-end platforms — student information systems, ERPs, dashboards and bespoke management tools tailored to your operations.</p>
+        </div>
+        <div class="card col-2" data-reveal data-reveal-delay="2">
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Process Automation</h3>
+          <p>Eliminate repetitive work — automate admissions, reporting, data entry, document workflows and integrations across your existing tools.</p>
+        </div>
+
+        <div class="card col-3" data-reveal>
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v0a3 3 0 0 0 .5 1.6M12 2a3 3 0 0 1 3 3v0a3 3 0 0 1-.5 1.6M5 9a3 3 0 0 0 0 6M19 9a3 3 0 0 1 0 6M12 22a3 3 0 0 0 3-3M12 22a3 3 0 0 1-3-3"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>Custom &amp; AI Integrations</h3>
+          <p>Bring intelligence into your stack — chat assistants, document processing, smart search and API integrations that connect everything you already use.</p>
+        </div>
+        <div class="card col-3" data-reveal data-reveal-delay="1">
+          <div class="card__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg></div>
+          <h3>Support &amp; Maintenance</h3>
+          <p>We don't disappear after launch — hosting, updates, monitoring and ongoing improvements keep your systems secure and dependable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS (dark) ===================== -->
+  <section class="section dark" id="process">
+    <div class="grid-bg"></div>
+    <div class="wrap" style="position:relative;z-index:2">
+      <div class="sec-head sec-head--center" data-reveal>
+        <span class="eyebrow eyebrow--dark"><span class="dot"></span>How we work</span>
+        <h2 class="h-sec">A simple path from <span class="grad-text">brief to delivery.</span></h2>
+        <p class="h-lead">Whether it's rolling out plagiarism software campus-wide or shipping a custom platform, we keep it clear and collaborative.</p>
+      </div>
+
+      <div class="steps" style="margin-top:54px">
+        <div class="step" data-reveal>
+          <div class="step__num">STEP 01</div>
+          <div class="step__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>Discover</h3>
+          <p>We listen to your goals, constraints and existing tools, then map exactly what you need.</p>
+        </div>
+        <div class="step" data-reveal data-reveal-delay="1">
+          <div class="step__num">STEP 02</div>
+          <div class="step__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3>Design &amp; Plan</h3>
+          <p>A clear proposal, scope and timeline — licensing options for tools, prototypes for software.</p>
+        </div>
+        <div class="step" data-reveal data-reveal-delay="2">
+          <div class="step__num">STEP 03</div>
+          <div class="step__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h3>Deliver</h3>
+          <p>We deploy, integrate and onboard your team — with training and documentation included.</p>
+        </div>
+        <div class="step" data-reveal data-reveal-delay="3">
+          <div class="step__num">STEP 04</div>
+          <div class="step__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></div>
+          <h3>Support</h3>
+          <p>Ongoing local support, renewals and enhancements so everything keeps running smoothly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY MANK ===================== -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="sec-head sec-head--center" data-reveal>
+        <span class="eyebrow"><span class="dot"></span>Why MANK</span>
+        <h2 class="h-sec">The partner institutions <span class="grad-text">keep coming back to.</span></h2>
+      </div>
+
+      <div class="why" style="margin-top:50px">
+        <div class="why__item" data-reveal>
+          <div class="why__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h3>Deep academic roots</h3>
+          <p>Years of working inside Sri Lankan higher education — from library supply to integrity tools — means we understand how institutions actually operate.</p>
+        </div>
+        <div class="why__item" data-reveal data-reveal-delay="1">
+          <div class="why__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg></div>
+          <h3>Trusted technology</h3>
+          <p>We represent established, proven products like Drillbit — and build software to the same standard of reliability and security.</p>
+        </div>
+        <div class="why__item" data-reveal data-reveal-delay="2">
+          <div class="why__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>Local, responsive support</h3>
+          <p>A real team you can reach — onboarding, training and quick answers, in your time zone and on your terms.</p>
+        </div>
+        <div class="why__item" data-reveal>
+          <div class="why__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h3>Security &amp; integrity first</h3>
+          <p>Whether it's student data or research documents, we treat confidentiality and academic integrity as non-negotiable.</p>
+        </div>
+        <div class="why__item" data-reveal data-reveal-delay="1">
+          <div class="why__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h3>End-to-end delivery</h3>
+          <p>One point of contact for tools, content and custom builds — no juggling multiple vendors for related needs.</p>
+        </div>
+        <div class="why__item" data-reveal data-reveal-delay="2">
+          <div class="why__icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div>
+          <h3>Outcomes, not just products</h3>
+          <p>We measure success by the result — fewer integrity breaches, smoother operations, real time saved.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BAND ===================== -->
+  <section class="section--tight">
+    <div class="wrap">
+      <div class="ctaband" data-reveal>
+        <h2 class="display">Ready to strengthen your institution?</h2>
+        <p>Tell us what you need — a Drillbit demo, a library order, or a custom system — and we'll come back with a clear plan and quote.</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+          <a href="#contact" class="btn btn-primary">Get a free consultation
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#solutions" class="btn btn-ghost">Browse solutions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact__info" data-reveal>
+          <span class="eyebrow"><span class="dot"></span>Contact us</span>
+          <h2 class="h-sec" style="margin-top:18px">Let's talk about <span class="grad-text">your needs.</span></h2>
+          <p>Reach out for product demos, pricing, library orders or a project brief. We typically respond within one business day.</p>
+          <div class="contact__list">
+            <div class="contact__row">
+              <div class="icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div><small>Email</small><b>hello@mankservice.lk</b> <span style="color:var(--ink-mute);font-size:12px">[placeholder]</span></div>
+            </div>
+            <div class="contact__row">
+              <div class="icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><small>Phone</small><b>+94 7X XXX XXXX</b> <span style="color:var(--ink-mute);font-size:12px">[placeholder]</span></div>
+            </div>
+            <div class="contact__row">
+              <div class="icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><small>Office</small><b>Colombo, Sri Lanka</b> <span style="color:var(--ink-mute);font-size:12px">[placeholder]</span></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" data-reveal data-reveal-delay="1" id="contactForm" novalidate>
+          <div class="form__fields" id="formFields">
+            <div class="form__grid">
+              <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" required /></div>
+              <div class="field"><label for="org">Institution / Company</label><input id="org" name="org" type="text" placeholder="University or organization" /></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required /></div>
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="+94 ..." /></div>
+              <div class="field field--full">
+                <label for="interest">I'm interested in</label>
+                <select id="interest" name="interest">
+                  <option>Drillbit plagiarism / AI detection</option>
+                  <option>Academic &amp; research tools</option>
+                  <option>University library supply</option>
+                  <option>Website development</option>
+                  <option>Software system</option>
+                  <option>Automation / integrations</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field field--full"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us a little about what you need..."></textarea></div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form__note">By sending, you agree to be contacted about your enquiry.</p>
+          </div>
+          <div class="form__ok" id="formOk">
+            <div class="icn"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+            <h3>Thank you!</h3>
+            <p>Your message has been noted. We'll get back to you within one business day.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a href="#top" class="brand">
+            <img src="assets/logo-mark.png" alt="MANK logo" class="brand__mark" />
+            <span class="brand__name">MANK<span>SERVICE INTERNATIONAL</span></span>
+          </a>
+          <p class="footer__about">Academic solutions and technology services for universities, institutes and forward-thinking organizations across Sri Lanka.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18.34V10.5H5.67v7.84h2.67zM7 9.31a1.54 1.54 0 1 0 0-3.08 1.54 1.54 0 0 0 0 3.08zM18.34 18.34v-4.3c0-2.3-1.23-3.37-2.87-3.37a2.48 2.48 0 0 0-2.24 1.23v-1.06h-2.67v7.5h2.67v-4.15c0-1.1.21-2.16 1.57-2.16 1.34 0 1.36 1.25 1.36 2.23v4.08h2.85z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+            <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.06L2 22l5.07-1.33A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.08-1.12l-.29-.17-3 .79.8-2.93-.19-.3A8 8 0 1 1 12 20zm4.4-5.8c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06a6.5 6.5 0 0 1-3.22-2.82c-.24-.42.24-.39.69-1.3.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64 1.54.66 2.14.72 2.9.6.46-.06 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Academic</h4>
+          <a href="#solutions">Drillbit Plagiarism</a>
+          <a href="#solutions">Research Tools</a>
+          <a href="#solutions">Library Supply</a>
+        </div>
+        <div class="footer__col">
+          <h4>Technology</h4>
+          <a href="#services">Web Development</a>
+          <a href="#services">Software Systems</a>
+          <a href="#services">Automation</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#why">Why MANK</a>
+          <a href="#process">How We Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> MANK Service International. All rights reserved.</span>
+        <span>Academic Solutions · Technology Services · Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
